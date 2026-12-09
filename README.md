@@ -8,6 +8,6 @@
 
 ## 更新说明
 
-澄听手机版 1.0.9
+正式版 1.0.10：MusicOps 补全提交修复（保存文字歌单 + /v1/search + enqueue）、导入进度按实际歌曲数显示在目标歌单、每日推荐来源可选 Plex/洛雪/两者、其他 App 播放时自动暂停并在其停止后自动续播、检查更新支持镜像兜底与下载进度条
 
-<!-- LATEST {"versionCode":310,"versionName":"正式版-1.0.9","file":"apk/chengting-1.0.9.apk","notes":"澄听手机版 1.0.9"} -->
+<!-- LATEST {"versionCode":370,"versionName":"正式版-1.0.10","file":"apk/chengting-1.0.10.apk","notes":"正式版 1.0.10：MusicOps 补全提交修复（保存文字歌单 + /v1/search + enqueue）、导入进度按实际歌曲数显示在目标歌单、每日推荐来源可选 Plex/洛雪/两者、其他 App 播放时自动暂停并在其停止后自动续播、检查更新支持镜像兜底与下载进度条"} -->
