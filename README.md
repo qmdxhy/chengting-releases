@@ -8,6 +8,6 @@
 
 ## 更新说明
 
-测试更新流程：MusicOps 提交修复 + 每日推荐来源 + 导入进度条按歌单显示
+更新测试：检查更新支持镜像兜底+120s 超时，下载显示进度条
 
-<!-- LATEST {"versionCode":364,"versionName":"测试版-2.12.10","file":"apk/chengting-2.12.10.apk","notes":"测试更新流程：MusicOps 提交修复 + 每日推荐来源 + 导入进度条按歌单显示"} -->
+<!-- LATEST {"versionCode":365,"versionName":"测试版-2.12.11","file":"apk/chengting-2.12.11.apk","notes":"更新测试：检查更新支持镜像兜底+120s 超时，下载显示进度条"} -->
