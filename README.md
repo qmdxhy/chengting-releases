@@ -8,6 +8,6 @@
 
 ## 更新说明
 
-正式版 1.0.9：包含检查更新、声境、专注/呼吸、StreamCache、MusicOps 订阅自动补全等全部改动
+测试更新流程：MusicOps 提交修复 + 每日推荐来源 + 导入进度条按歌单显示
 
-<!-- LATEST {"versionCode":310,"versionName":"1.0.9","file":"apk/chengting-1.0.9.apk","notes":"正式版 1.0.9：包含检查更新、声境、专注/呼吸、StreamCache、MusicOps 订阅自动补全等全部改动"} -->
+<!-- LATEST {"versionCode":364,"versionName":"测试版-2.12.10","file":"apk/chengting-2.12.10.apk","notes":"测试更新流程：MusicOps 提交修复 + 每日推荐来源 + 导入进度条按歌单显示"} -->
