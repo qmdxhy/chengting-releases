@@ -8,6 +8,6 @@
 
 ## 更新说明
 
-正式版 1.1.0：MusicOps 补全提交修复、导入进度按歌曲数显示在目标歌单、每日推荐来源可选 Plex/洛雪/两者、其他 App 播放时自动暂停并停止后续播、检查更新镜像兜底+下载进度条
+正式版 1.1.1：检查更新优先走 jsDelivr 镜像（raw.githubusercontent 有缓存会读到旧版本标记）
 
-<!-- LATEST {"versionCode":371,"versionName":"正式版-1.1.0","file":"apk/chengting-1.1.0.apk","notes":"正式版 1.1.0：MusicOps 补全提交修复、导入进度按歌曲数显示在目标歌单、每日推荐来源可选 Plex/洛雪/两者、其他 App 播放时自动暂停并停止后续播、检查更新镜像兜底+下载进度条"} -->
+<!-- LATEST {"versionCode":372,"versionName":"正式版-1.1.1","file":"apk/chengting-1.1.1.apk","notes":"正式版 1.1.1：检查更新优先走 jsDelivr 镜像（raw.githubusercontent 有缓存会读到旧版本标记）"} -->
