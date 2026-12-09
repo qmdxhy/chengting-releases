@@ -8,6 +8,6 @@
 
 ## 更新说明
 
-正式版 1.1.1：检查更新优先走 jsDelivr 镜像（raw.githubusercontent 有缓存会读到旧版本标记）
+正式版 1.1.2：检查更新改为「多镜像 + 更新包可下载校验 + 取最大版本」，避免 CDN 缓存导致读到旧版本或失效安装包
 
-<!-- LATEST {"versionCode":372,"versionName":"正式版-1.1.1","file":"apk/chengting-1.1.1.apk","notes":"正式版 1.1.1：检查更新优先走 jsDelivr 镜像（raw.githubusercontent 有缓存会读到旧版本标记）"} -->
+<!-- LATEST {"versionCode":373,"versionName":"正式版-1.1.2","file":"apk/chengting-1.1.2.apk","notes":"正式版 1.1.2：检查更新改为「多镜像 + 更新包可下载校验 + 取最大版本」，避免 CDN 缓存导致读到旧版本或失效安装包"} -->
