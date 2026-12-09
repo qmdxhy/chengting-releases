@@ -1,14 +1,13 @@
-# 澄听 · 发布仓库
+# 澄听
 
-这个仓库只放 **APK 与版本信息**，App 里的「设置 → 关于 → 检查更新」会读它。
+一个 Android 音乐 / 有声书播放器。这个仓库只放 **介绍** 和 **安装包**，App 的「设置 → 关于 → 检查更新」会读下面的版本标记。
 
-- `version.json`：最新版本信息（versionCode / versionName / 下载地址 / 更新说明）
-- `apk/`：历史安装包（文件名建议 `chengting-<版本>.apk`）
+## 安装
 
-## 发新版本步骤
+下载 `apk/` 下最新的 `chengting-<版本>.apk`，覆盖安装即可（同一签名，会保留数据）。
 
-1. 把新 APK 放进 `apk/chengting-<版本>.apk`
-2. 改 `version.json` 的 `versionCode` / `versionName` / `url` / `notes`
-3. push 到 `main`
+## 更新说明
 
-App 判断规则：`version.json` 的 `versionCode` **大于** 当前安装包版本码时提示更新。
+检查更新改读 README 版本标记；发布仓库只留介绍与安装包
+
+<!-- LATEST {"versionCode":309,"versionName":"测试版-3.2.9","file":"apk/chengting-3.2.9.apk","notes":"检查更新改读 README 版本标记；发布仓库只留介绍与安装包"} -->
