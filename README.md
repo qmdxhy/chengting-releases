@@ -8,6 +8,6 @@
 
 ## 更新说明
 
-正式版 1.1.5：更新弹窗精简、下载进度实时刷新（含无 Content-Length 的镜像）
+正式版 1.1.6：检查更新并行提速；更新弹窗精简
 
-<!-- LATEST {"versionCode":396,"versionName":"正式版-1.1.5","file":"apk/chengting-1.1.5.apk","notes":"正式版 1.1.5：更新弹窗精简、下载进度实时刷新（含无 Content-Length 的镜像）"} -->
+<!-- LATEST {"versionCode":398,"versionName":"正式版-1.1.6","file":"apk/chengting-1.1.6.apk","notes":"正式版 1.1.6：检查更新并行提速；更新弹窗精简"} -->
