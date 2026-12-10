@@ -8,6 +8,6 @@
 
 ## 更新说明
 
-正式版 1.1.4：检查更新新增国内加速镜像 ghfast.top / gh-proxy.com（不用挂代理也能检查与下载更新），镜像探测支持 HEAD 失败自动改 GET；其它同 1.1.3
+正式版 1.1.5：更新弹窗精简、下载进度实时刷新（含无 Content-Length 的镜像）
 
-<!-- LATEST {"versionCode":394,"versionName":"正式版-1.1.4","file":"apk/chengting-1.1.4.apk","notes":"正式版 1.1.4：检查更新新增国内加速镜像 ghfast.top / gh-proxy.com（不用挂代理也能检查与下载更新），镜像探测支持 HEAD 失败自动改 GET；其它同 1.1.3"} -->
+<!-- LATEST {"versionCode":396,"versionName":"正式版-1.1.5","file":"apk/chengting-1.1.5.apk","notes":"正式版 1.1.5：更新弹窗精简、下载进度实时刷新（含无 Content-Length 的镜像）"} -->
