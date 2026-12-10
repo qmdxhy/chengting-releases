@@ -8,6 +8,6 @@
 
 ## 更新说明
 
-正式版 1.1.6：检查更新并行提速；更新弹窗精简
+正式版 1.1.4：设置页归纳、服务器列表切换、检查更新多镜像与下载进度
 
-<!-- LATEST {"versionCode":398,"versionName":"正式版-1.1.6","file":"apk/chengting-1.1.6.apk","notes":"正式版 1.1.6：检查更新并行提速；更新弹窗精简"} -->
+<!-- LATEST {"versionCode":394,"versionName":"正式版-1.1.4","file":"apk/chengting-1.1.4.apk","notes":"正式版 1.1.4：设置页归纳、服务器列表切换、检查更新多镜像与下载进度"} -->
