@@ -4,9 +4,9 @@
 
 ## 更新说明
 
-正式版 1.2.1：新增星穹声场全深色主题与玻璃流体播放页（艺人分组卡片/听书与影视库视觉统一）；接入手机听读同步生产联调 v0.3；修复听书搜索范围串源（仅搜自建书库与B站）与播放列表点击高亮；大幅优化自建书库加载性能与听书播放起播/StreamCache边播边存/大缓冲防卡顿，升级覆盖安装保留播放队列与进度
+正式版 1.2.2：升级手机听读同步至 v0.3.1 全员单书公测；重做番茄小说风格边听边看阅读器（长按段落悬浮条、上下滚动/左右平移/点击翻页、固定浮层工具栏不抖动、退出听书熄灭高亮、首页预探测自动直达边听边看）；升级自建书库 ABS 2.26+ 短期 accessToken 与自动刷新，优化听书大缓冲防卡顿、毫秒级外插同步及听书搜索自建书库置顶
 
-- 音乐版 SHA-256: `71e492c9fe53cd5888d16000c34359b869975c226c8708c2cdd1a7f67b359f1c`
-- 影视版 SHA-256: `312991739458840fd798efd28ceedc33f558c4e6502466c8e67a9095308a02ff`
+- 音乐版 SHA-256: `a06680187e607e098674554f73806dfef49a5a04853c0c983d2f5bd4cfc69f1d`
+- 影视版 SHA-256: `547e63b512dbca6329b58804fcb85fc6cbcb741036d2ff85a282fbfc313cc9d1`
 
-<!-- LATEST {"versionCode":707,"versionName":"正式版-1.2.1","file":"apk/chengting-1.2.1.apk","sha256":"71e492c9fe53cd5888d16000c34359b869975c226c8708c2cdd1a7f67b359f1c","notes":"正式版 1.2.1：新增星穹声场全深色主题与玻璃流体播放页（艺人分组卡片/听书与影视库视觉统一）；接入手机听读同步生产联调 v0.3；修复听书搜索范围串源（仅搜自建书库与B站）与播放列表点击高亮；大幅优化自建书库加载性能与听书播放起播/StreamCache边播边存/大缓冲防卡顿，升级覆盖安装保留播放队列与进度","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.2.1/chengting-1.2.1-film.apk","sha256Film":"312991739458840fd798efd28ceedc33f558c4e6502466c8e67a9095308a02ff"} -->
+<!-- LATEST {"versionCode":715,"versionName":"正式版-1.2.2","file":"apk/chengting-1.2.2.apk","sha256":"a06680187e607e098674554f73806dfef49a5a04853c0c983d2f5bd4cfc69f1d","notes":"正式版 1.2.2：升级手机听读同步至 v0.3.1 全员单书公测；重做番茄小说风格边听边看阅读器（长按段落悬浮条、上下滚动/左右平移/点击翻页、固定浮层工具栏不抖动、退出听书熄灭高亮、首页预探测自动直达边听边看）；升级自建书库 ABS 2.26+ 短期 accessToken 与自动刷新，优化听书大缓冲防卡顿、毫秒级外插同步及听书搜索自建书库置顶","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.2.2/chengting-1.2.2-film.apk","sha256Film":"547e63b512dbca6329b58804fcb85fc6cbcb741036d2ff85a282fbfc313cc9d1"} -->
