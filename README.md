@@ -1,12 +1,24 @@
-# 澄听
+# 澄听 · 正式版 1.2.3
 
-一个 Android 音乐 / 有声书 / 影视播放器。App 的「设置 → 关于 → 检查更新」会读取下方版本标记。
+Android 音乐、听书与影视播放器。可在「设置 → 关于 → 检查更新」获取对应版本。
 
-## 更新说明
+请选择一个安装包，两个版本会相互覆盖，不能同时安装。版本码：725。
 
-正式版 1.2.2：升级手机听读同步至 v0.3.1 全员单书公测；重做番茄小说风格边听边看阅读器（长按段落悬浮条、上下滚动/左右平移/点击翻页、固定浮层工具栏不抖动、退出听书熄灭高亮、首页预探测自动直达边听边看）；升级自建书库 ABS 2.26+ 短期 accessToken 与自动刷新，优化听书大缓冲防卡顿、毫秒级外插同步及听书搜索自建书库置顶
+### [音乐版 · 3.7 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.2.3/chengting-1.2.3.apk)
 
-- 音乐版 SHA-256: `a06680187e607e098674554f73806dfef49a5a04853c0c983d2f5bd4cfc69f1d`
-- 影视版 SHA-256: `547e63b512dbca6329b58804fcb85fc6cbcb741036d2ff85a282fbfc313cc9d1`
+包含音乐、听书和边听边读，不含影视模块。
 
-<!-- LATEST {"versionCode":715,"versionName":"正式版-1.2.2","file":"apk/chengting-1.2.2.apk","sha256":"a06680187e607e098674554f73806dfef49a5a04853c0c983d2f5bd4cfc69f1d","notes":"正式版 1.2.2：升级手机听读同步至 v0.3.1 全员单书公测；重做番茄小说风格边听边看阅读器（长按段落悬浮条、上下滚动/左右平移/点击翻页、固定浮层工具栏不抖动、退出听书熄灭高亮、首页预探测自动直达边听边看）；升级自建书库 ABS 2.26+ 短期 accessToken 与自动刷新，优化听书大缓冲防卡顿、毫秒级外插同步及听书搜索自建书库置顶","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.2.2/chengting-1.2.2-film.apk","sha256Film":"547e63b512dbca6329b58804fcb85fc6cbcb741036d2ff85a282fbfc313cc9d1"} -->
+优化长篇听书的章节加载和字幕识别，支持先读原文再听书。正在听的悬浮控件默认只显示圆形封面，点击后展开。改进播放进度同步和 WebDAV 自动备份的确认与冲突保护。
+
+### [影视完整版 · 96.2 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.2.3/chengting-1.2.3-film.apk)
+
+包含音乐版全部功能和本次更新，另含影视库及视频播放器。
+
+修复影视库海报不显示和部分页面空白的问题，统一筛选项与剧集的字体和对齐方式，优化影视列表加载。
+
+### SHA-256
+
+- 音乐版：`1a5fc77c91db4484f1a573d4375eaf6cd7c4904b54d3b082194e8d37147c7120`
+- 影视完整版：`d57a16a58dcdbbd57bfe43af9f492284f1e611430b26f32d5c93d36e740cb3cd`
+
+<!-- LATEST {"versionCode":725,"versionName":"正式版-1.2.3","file":"apk/chengting-1.2.3.apk","sha256":"1a5fc77c91db4484f1a573d4375eaf6cd7c4904b54d3b082194e8d37147c7120","notes":"优化长篇听书的章节加载和字幕识别，支持先读原文再听书。正在听的悬浮控件默认只显示圆形封面，点击后展开。改进播放进度同步和 WebDAV 自动备份的确认与冲突保护。","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.2.3/chengting-1.2.3-film.apk","sha256Film":"d57a16a58dcdbbd57bfe43af9f492284f1e611430b26f32d5c93d36e740cb3cd","notesFilm":"修复影视库海报不显示和部分页面空白的问题，统一筛选项与剧集的字体和对齐方式，优化影视列表加载。优化长篇听书的章节加载和字幕识别，支持先读原文再听书。正在听的悬浮控件默认只显示圆形封面，点击后展开。改进播放进度同步和 WebDAV 自动备份的确认与冲突保护。"} -->
