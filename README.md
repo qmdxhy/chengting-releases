@@ -1,24 +1,24 @@
-# 澄听 · 正式版 1.2.9
+# 澄听 · 正式版 1.3.0
 
 Android 音乐、听书与影视播放器。可在「设置 → 关于 → 检查更新」获取对应版本。
 
-请选择一个安装包，两个版本会相互覆盖，不能同时安装。版本码：783。
+请选择一个安装包，两个版本会相互覆盖，不能同时安装。版本码：793。
 
-### [音乐版 · 3.7 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.2.9/chengting-1.2.9.apk)
+### [音乐版 · 3.7 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.0/chengting-1.3.0.apk)
 
 包含音乐、听书和边听边读，不含影视模块。
 
-新增跨设备接力续播、云端多版本历史备份（保留最近 5 份加密快照）与登录设备管理；优化车载/CarLife 后台自动获取歌词与时间戳解析，切歌自动清除旧歌词；修复自建书库令牌频繁过期的问题并新增重新登录入口。
+新增蓝牙/车机连接自动续播与断开自动暂停、音乐下一首智能预缓存、系统桌面悬浮歌词、尘封宝藏与 80s/90s/00s/10s 年代电台；新增自建书库封面 30 天本地磁盘缓存大幅减少服务器请求；优化自建书库顶部「大图 + 小图」轮播展示与跨分类智能推荐策略。
 
-### [影视完整版 · 96.4 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.2.9/chengting-1.2.9-film.apk)
+### [影视完整版 · 96.4 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.0/chengting-1.3.0-film.apk)
 
 包含音乐版全部功能。
 
-包含音乐版全部更新；新增豆瓣账号内置登录与观影同步（支持看完电影自动同步到豆瓣已看及手动补同步）；新增画中画小窗自由缩放与播放界面全屏滑动手势（进度、亮度、音量）；修复 4K HEVC 续播二次跳转闪屏问题。
+包含音乐版全部更新；新增完整弹幕系统（自定义弹幕 API-1~API-4、连通检测、关键词屏蔽、首帧同步显示与恒速硬件加速流畅滚动）；新增播放长按 2 倍速、片尾 18 秒连播倒计时、在线搜索外挂字幕与详情页豆瓣评分；修复起播黑屏卡顿、点击播放延迟及播放队列缩略图与菜单重叠问题。
 
 ### SHA-256
 
-- 音乐版：`1e4c7ebe01d1ae8f03b7f3f5069b225e4861fd749e445c4beb3f7e14ded7a672`
-- 影视完整版：`b6fd68533378f8e82dfc4e1ff82c7e6f1ac6989f67b50bceb9a30dfb3d6c72be`
+- 音乐版：`e063c27732d51a1058422e07ce39bfd05f465e441b991db49d73203e6b3558cd`
+- 影视完整版：`d0e88fb2a7e0eded49380bbbc090e275a4a3bdc4b3c84d382ea6e489f0d66b2a`
 
-<!-- LATEST {"versionCode":783,"versionName":"正式版-1.2.9","file":"apk/chengting-1.2.9.apk","sha256":"1e4c7ebe01d1ae8f03b7f3f5069b225e4861fd749e445c4beb3f7e14ded7a672","notes":"新增跨设备接力续播、云端多版本历史备份（保留最近 5 份加密快照）与登录设备管理；优化车载/CarLife 后台自动获取歌词与时间戳解析，切歌自动清除旧歌词；修复自建书库令牌频繁过期的问题并新增重新登录入口。","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.2.9/chengting-1.2.9-film.apk","sha256Film":"b6fd68533378f8e82dfc4e1ff82c7e6f1ac6989f67b50bceb9a30dfb3d6c72be","notesFilm":"包含音乐版全部更新；新增豆瓣账号内置登录与观影同步（支持看完电影自动同步到豆瓣已看及手动补同步）；新增画中画小窗自由缩放与播放界面全屏滑动手势（进度、亮度、音量）；修复 4K HEVC 续播二次跳转闪屏问题。"} -->
+<!-- LATEST {"versionCode":793,"versionName":"正式版-1.3.0","file":"apk/chengting-1.3.0.apk","sha256":"e063c27732d51a1058422e07ce39bfd05f465e441b991db49d73203e6b3558cd","notes":"新增蓝牙/车机连接自动续播与断开自动暂停、音乐下一首智能预缓存、系统桌面悬浮歌词、尘封宝藏与 80s/90s/00s/10s 年代电台；新增自建书库封面 30 天本地磁盘缓存大幅减少服务器请求；优化自建书库顶部「大图 + 小图」轮播展示与跨分类智能推荐策略。","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.0/chengting-1.3.0-film.apk","sha256Film":"d0e88fb2a7e0eded49380bbbc090e275a4a3bdc4b3c84d382ea6e489f0d66b2a","notesFilm":"包含音乐版全部更新；新增完整弹幕系统（自定义弹幕 API-1~API-4、连通检测、关键词屏蔽、首帧同步显示与恒速硬件加速流畅滚动）；新增播放长按 2 倍速、片尾 18 秒连播倒计时、在线搜索外挂字幕与详情页豆瓣评分；修复起播黑屏卡顿、点击播放延迟及播放队列缩略图与菜单重叠问题。"} -->
