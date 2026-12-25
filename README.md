@@ -10,24 +10,26 @@
 
 检查更新：设置 → 关于与调试 → 版本信息 → 检查更新。
 
-## Android · 正式版 1.3.1
+## Android · 正式版 1.3.2
 
-音乐版和影视完整版二选一，两者会相互覆盖，不能同时安装。检查更新：设置 → 关于 → 检查更新。
+Android 音乐、听书与影视播放器。可在「设置 → 关于 → 检查更新」获取对应版本。
 
-### [音乐版 · 3.8 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.1/chengting-1.3.1.apk)
+请选择一个安装包，两个版本会相互覆盖，不能同时安装。版本码：809。
+
+### [音乐版 · 3.9 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.2/chengting-1.3.2.apk)
 
 包含音乐、听书和边听边读，不含影视模块。
 
-修复进度条轻点或拖动时重复跳转的问题，优化暂停、停止和转码续播；下载与缓存导出按实际音频格式保存。云端自动备份遇到版本冲突时暂停上传，避免覆盖其他设备的更新。
+新增本地图片缓存，优化音乐、听书封面加载和播放衔接。云端备份改用账号托管，改进恢复与多设备冲突保护。自建服务请先升级至支持托管备份的协议 v2，再更新各端。托管备份不是端到端加密，服务方可解密；旧个人密钥备份请先在原设备保留本地副本。
 
-### [影视完整版 · 96.4 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.1/chengting-1.3.1-film.apk)
+### [影视完整版 · 96.5 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.2/chengting-1.3.2-film.apk)
 
-包含音乐版全部更新。会员页新增豆瓣二级页，可切换自动同步或手动同步已看；澄听云备份新增豆瓣登录凭据与弹幕 API 配置。修复投屏拖动进度条时误操作本地播放器的问题。云备份并非端到端加密，服务方可解密；恢复可能覆盖豆瓣登录和弹幕配置，这两项不支持本地回滚。
+包含音乐版全部更新。统一电影、演唱会和剧集详情页，增加多来源评分，优化详情页切换和选集体验；补查缺失的音视频信息，减少切集闪烁。优化 Emby 字幕识别、起播及快进快退手势。
 
 ### SHA-256
 
-- 音乐版：`90d3d2b28449334a513815aedc908cfaa83e9bca31659c5417e5b37fc1e8ca05`
-- 影视完整版：`ecd8068e752fe712fd2fe187beeaccbc892e2f3522e12267c5d7b41cb9ea13e2`
+- 音乐版：`c960a0bcc23493e2c2856076b07d7cf31e8dae054effeb4598a6757d1bee78a0`
+- 影视完整版：`fd03203d60ca28f1e9a766bd944bdf5f9a8206e9d2eee8ea5022c171114186a5`
 - Windows x64：`6aaac4eb010b5f6f5ce470629a0019260fbbe352b918df5fbfbab449fe9048d6`
 
-<!-- LATEST {"versionCode":795,"versionName":"正式版-1.3.1","file":"apk/chengting-1.3.1.apk","sha256":"90d3d2b28449334a513815aedc908cfaa83e9bca31659c5417e5b37fc1e8ca05","notes":"修复进度条轻点或拖动时重复跳转的问题，优化暂停、停止和转码续播；下载与缓存导出按实际音频格式保存。云端自动备份遇到版本冲突时暂停上传，避免覆盖其他设备的更新。","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.1/chengting-1.3.1-film.apk","sha256Film":"ecd8068e752fe712fd2fe187beeaccbc892e2f3522e12267c5d7b41cb9ea13e2","notesFilm":"包含音乐版全部更新。会员页新增豆瓣二级页，可切换自动同步或手动同步已看；澄听云备份新增豆瓣登录凭据与弹幕 API 配置。修复投屏拖动进度条时误操作本地播放器的问题。云备份并非端到端加密，服务方可解密；恢复可能覆盖豆瓣登录和弹幕配置，这两项不支持本地回滚。"} -->
+<!-- LATEST {"versionCode":809,"versionName":"正式版-1.3.2","file":"apk/chengting-1.3.2.apk","sha256":"c960a0bcc23493e2c2856076b07d7cf31e8dae054effeb4598a6757d1bee78a0","notes":"新增本地图片缓存，优化音乐、听书封面加载和播放衔接。云端备份改用账号托管，改进恢复与多设备冲突保护。自建服务请先升级至支持托管备份的协议 v2，再更新各端。托管备份不是端到端加密，服务方可解密；旧个人密钥备份请先在原设备保留本地副本。","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.2/chengting-1.3.2-film.apk","sha256Film":"fd03203d60ca28f1e9a766bd944bdf5f9a8206e9d2eee8ea5022c171114186a5","notesFilm":"包含音乐版全部更新。统一电影、演唱会和剧集详情页，增加多来源评分，优化详情页切换和选集体验；补查缺失的音视频信息，减少切集闪烁。优化 Emby 字幕识别、起播及快进快退手势。"} -->
