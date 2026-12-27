@@ -14,13 +14,13 @@
 
 澄镜沿用原包名和签名，可直接覆盖升级。可在「设置 → 关于 → 检查更新」获取对应版本。
 
-请选择一个安装包，两个版本会相互覆盖，不能同时安装。版本码：840。
+请选择一个安装包，两个版本会相互覆盖，不能同时安装。版本码：841。
 
 ### [音乐版 · 4 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.5/chengting-1.3.5.apk)
 
 包含音乐、听书和边听边读，不含影视模块。
 
-优化听书封面和目录加载，修复章节续听、进度记忆及书库总数显示。
+听书「全部」现在包含所有可访问的分类，包括白噪音和播客，列表、总数和翻页同步更新。优化听书封面和目录加载，修复章节续听、进度记忆及书库总数显示。
 
 ### [影视完整版 · 96.6 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.5/chengting-1.3.5-film.apk)
 
@@ -28,8 +28,8 @@
 
 ### SHA-256
 
-- 音乐版：`43236a1857442a92a4e0787d8a70e40361f20b674f55871b3c1caa09ce423a3b`
-- 影视完整版：`47eb5e150fe90bb1a5645ecdb5a18846da43727f7a70403fe42d08161305a5b2`
+- 音乐版：`ac080faf942274096bc5f896c43e09084d129ba7660c48130f67d6bf8a9097cc`
+- 影视完整版：`90b9445bd2704150984c10ad0505a8f1ccb103c2ae22acd43d61c2d5b7b2c674`
 - Windows x64：`6aaac4eb010b5f6f5ce470629a0019260fbbe352b918df5fbfbab449fe9048d6`
 
-<!-- LATEST {"versionCode":840,"versionName":"正式版-1.3.5","file":"apk/chengting-1.3.5.apk","sha256":"43236a1857442a92a4e0787d8a70e40361f20b674f55871b3c1caa09ce423a3b","notes":"优化听书封面和目录加载，修复章节续听、进度记忆及书库总数显示。","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.5/chengting-1.3.5-film.apk","sha256Film":"47eb5e150fe90bb1a5645ecdb5a18846da43727f7a70403fe42d08161305a5b2","notesFilm":"包含音乐版全部更新。优化影视库和剧集详情加载，改进弹幕搜索、分集匹配、行数与样式设置，缩小播放器两侧双击快退和快进区域。"} -->
+<!-- LATEST {"versionCode":841,"versionName":"正式版-1.3.5","file":"apk/chengting-1.3.5.apk","sha256":"ac080faf942274096bc5f896c43e09084d129ba7660c48130f67d6bf8a9097cc","notes":"听书「全部」现在包含所有可访问的分类，包括白噪音和播客，列表、总数和翻页同步更新。优化听书封面和目录加载，修复章节续听、进度记忆及书库总数显示。","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.5/chengting-1.3.5-film.apk","sha256Film":"90b9445bd2704150984c10ad0505a8f1ccb103c2ae22acd43d61c2d5b7b2c674","notesFilm":"包含音乐版全部更新。优化影视库和剧集详情加载，改进弹幕搜索、分集匹配、行数与样式设置，缩小播放器两侧双击快退和快进区域。"} -->
