@@ -10,26 +10,26 @@
 
 检查更新：设置 → 关于与调试 → 版本信息 → 检查更新。
 
-## Android · 正式版 1.3.4
+## Android · 正式版 1.3.5
 
-澄听已更名为澄镜，沿用原包名和签名，可直接覆盖升级。可在「设置 → 关于 → 检查更新」获取对应版本。
+澄镜沿用原包名和签名，可直接覆盖升级。可在「设置 → 关于 → 检查更新」获取对应版本。
 
-请选择一个安装包，两个版本会相互覆盖，不能同时安装。版本码：826。
+请选择一个安装包，两个版本会相互覆盖，不能同时安装。版本码：840。
 
-### [音乐版 · 3.9 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.4/chengting-1.3.4.apk)
+### [音乐版 · 4 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.5/chengting-1.3.5.apk)
 
 包含音乐、听书和边听边读，不含影视模块。
 
-澄听更名为澄镜，更新应用图标。优化听书封面与目录加载，加载期间可选择章节、排序或预约续播，关闭目录或换书会取消待播放。数据同步页保留 WebDAV 备份恢复，云端备份恢复请前往 One。
+优化听书封面和目录加载，修复章节续听、进度记忆及书库总数显示。
 
-### [影视完整版 · 96.6 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.4/chengting-1.3.4-film.apk)
+### [影视完整版 · 96.6 MiB](https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.5/chengting-1.3.5-film.apk)
 
-包含音乐版全部更新。媒体库支持切换影视服务器，优化详情加载与缓存，补充 STRM 剧集的音视频参数，减少切集时显示错误信息。
+包含音乐版全部更新。优化影视库和剧集详情加载，改进弹幕搜索、分集匹配、行数与样式设置，缩小播放器两侧双击快退和快进区域。
 
 ### SHA-256
 
-- 音乐版：`1bbead9493c67f265e016568983aa95306b4eb14ceb25305e6b019cb09e87827`
-- 影视完整版：`5233f501eaa36b415a645c08af118b0cb0dcc43335b8bdb883f2cc3afb200c46`
+- 音乐版：`43236a1857442a92a4e0787d8a70e40361f20b674f55871b3c1caa09ce423a3b`
+- 影视完整版：`47eb5e150fe90bb1a5645ecdb5a18846da43727f7a70403fe42d08161305a5b2`
 - Windows x64：`6aaac4eb010b5f6f5ce470629a0019260fbbe352b918df5fbfbab449fe9048d6`
 
-<!-- LATEST {"versionCode":826,"versionName":"正式版-1.3.4","file":"apk/chengting-1.3.4.apk","sha256":"1bbead9493c67f265e016568983aa95306b4eb14ceb25305e6b019cb09e87827","notes":"澄听更名为澄镜，更新应用图标。优化听书封面与目录加载，加载期间可选择章节、排序或预约续播，关闭目录或换书会取消待播放。数据同步页保留 WebDAV 备份恢复，云端备份恢复请前往 One。","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.4/chengting-1.3.4-film.apk","sha256Film":"5233f501eaa36b415a645c08af118b0cb0dcc43335b8bdb883f2cc3afb200c46","notesFilm":"包含音乐版全部更新。媒体库支持切换影视服务器，优化详情加载与缓存，补充 STRM 剧集的音视频参数，减少切集时显示错误信息。"} -->
+<!-- LATEST {"versionCode":840,"versionName":"正式版-1.3.5","file":"apk/chengting-1.3.5.apk","sha256":"43236a1857442a92a4e0787d8a70e40361f20b674f55871b3c1caa09ce423a3b","notes":"优化听书封面和目录加载，修复章节续听、进度记忆及书库总数显示。","fileFilm":"https://github.com/qmdxhy/chengting-releases/releases/download/v1.3.5/chengting-1.3.5-film.apk","sha256Film":"47eb5e150fe90bb1a5645ecdb5a18846da43727f7a70403fe42d08161305a5b2","notesFilm":"包含音乐版全部更新。优化影视库和剧集详情加载，改进弹幕搜索、分集匹配、行数与样式设置，缩小播放器两侧双击快退和快进区域。"} -->
